@@ -1,0 +1,4 @@
+.pbi/
+*.abf
+*.pbix
+.ipynb_checkpoints/
